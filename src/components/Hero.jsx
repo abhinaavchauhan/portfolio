@@ -1,7 +1,8 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import Typewriter from 'typewriter-effect';
-import { ChevronRight, Download, Terminal } from 'lucide-react';
+import { Download, Terminal } from 'lucide-react';
+import resumePDF from '../assets/Resume.pdf';
 
 const Hero = () => {
   const containerRef = useRef(null);
@@ -83,7 +84,8 @@ const Hero = () => {
             className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto"
           >
             <a 
-              href="/resume.html" 
+              href={resumePDF} 
+              download="Abhinav_Chauhan_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto group relative px-8 py-4 bg-accent1 text-black font-semibold rounded-full hover:bg-white transition-all duration-300 shadow-[0_0_20px_rgba(0,240,255,0.4)] hover:shadow-[0_0_30px_rgba(255,255,255,0.6)] flex items-center justify-center gap-2 overflow-hidden"
